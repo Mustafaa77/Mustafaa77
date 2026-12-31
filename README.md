@@ -56,7 +56,7 @@
 | **Optik Okumalı Sınav Destek Sistemi** *(Bitirme Projesi)* | OpenCV ile optik form okuma, konu bazlı analiz ve çalışma planı sunan karar destek sistemi. | `Next.js` `FastAPI` `OpenCV` `Supabase` |
 | [**Endüstriyel Parça Sayım & Sınıflandırma**](https://github.com/Mustafaa77/ymh463-parca-sayim-siniflandirma) | Üretim bandındaki parçaları watershed segmentasyonu ve özel PyTorch CNN (%97,9 doğruluk) ile sayıp sınıflandıran hibrit uygulama. | `Python` `OpenCV` `PyTorch` `Streamlit` |
 | **FitAsistan** | Yönetim panelli, web ve mobil uyumlu antrenman & beslenme takip uygulaması. | `React` `TypeScript` `Supabase` `Capacitor.js` |
-| **Flixit (KINO)** | Gerçek zamanlı Watch Party senkronizasyonu ve yapay zeka sohbet asistanı içeren medya platformu. | `Next.js` `Firebase` `Backblaze B2` `Capacitor.js` |
+| **Noxen** | Gerçek zamanlı Watch Party senkronizasyonu ve yapay zeka sohbet asistanı içeren medya platformu. | `Next.js` `Firebase` `Backblaze B2` `Capacitor.js` |
 
 ---
 
